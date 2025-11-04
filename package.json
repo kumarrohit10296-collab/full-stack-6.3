@@ -1,0 +1,17 @@
+{
+  "name": "nimbus-account-transfer",
+  "version": "1.0.0",
+  "description": "Simple Express API simulating account transfers with balance validation (no DB transactions).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Rohit Kumar",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "body-parser": "^1.20.2",
+    "nodemon": "^3.0.1"
+  }
+}
